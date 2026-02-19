@@ -22,6 +22,11 @@ Sites built entirely by Claude Code using this skill:
 | [Onyx](https://onyx-dev-ten.vercel.app/) | AI-powered DevOps platform landing page |
 | [Aura](https://aura-agency-nine.vercel.app/) | AI ambient soundscape app landing page |
 
+
+<img width="1920" height="1080" alt="aura-dark" src="https://github.com/user-attachments/assets/e2b31b10-de5c-4a31-b5ce-44bc13b853cd" />
+
+<img width="1920" height="1080" alt="only-dark" src="https://github.com/user-attachments/assets/b569d7f8-b7bc-4422-9656-ec8be9af47ac" />
+
 ## Installation
 
 ```bash
